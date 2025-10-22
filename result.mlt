@@ -1,0 +1,53 @@
+
+      <mlt LC_NUMERIC="C" version="7.33.0">
+      <profile description="automatic" width="1280" height="720" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="16" display_aspect_den="9" frame_rate_num="60" frame_rate_den="1" colorspace="709"/>
+      <producer id="black" in="00:00:00.000" out="00:03:12.683">
+        <property name="length">00:03:12.700</property>
+        <property name="eof">pause</property>
+        <property name="resource">0</property>
+        <property name="aspect_ratio">1</property>
+        <property name="mlt_service">color</property>
+        <property name="mlt_image_format">rgba</property>
+        <property name="set.test_audio">0</property>
+      </producer>
+      <playlist id="background">
+        <entry producer="black" in="00:00:00.000" out="00:03:12.683"/>
+      </playlist>
+
+        <producer id="clip879">
+          <property name="resource">/home/deck/Videos/SKVideo/Jump/Jump_Dash.png</property>
+          <property name="eof">pause</property>
+        </producer>
+        <playlist id="playlist0">
+          <blank length="0"/>
+          <entry producer="clip879" in="0" out="100"/>
+        </playlist>
+    
+
+        <producer id="clip845">
+          <property name="resource">/home/deck/Videos/challange.mkv</property>
+          <property name="eof">pause</property>
+        </producer>
+        <playlist id="playlist1">
+          <blank length="100"/>
+          <entry producer="clip845" in="200" out="300"/>
+        </playlist>
+    
+
+        <producer id="clip417">
+          <property name="resource">/home/deck/Videos/SKVideo/Jump/Jump_Dash.png</property>
+          <property name="eof">pause</property>
+        </producer>
+        <playlist id="playlist2">
+          <blank length="200"/>
+          <entry producer="clip417" in="0" out="100"/>
+        </playlist>
+    
+        <tractor>
+          <track producer="background"/>
+            <track producer="playlist0" />
+            <track producer="playlist1" />
+            <track producer="playlist2" />
+        </tractor>
+      </mlt>
+    

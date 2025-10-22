@@ -9,14 +9,15 @@ export function SKVideo(props: BaseClipProps) {
 export function MainVideo() {
   return (
     <Row>
-      <SKVideo start={0} end={2000} />
-      <Col>
-        <Loader
-          filename="/home/deck/Videos/SKVideo/Jump/Jump_Dash.png"
-          length={1000}
-        />
-        <SKVideo start={4000} end={8000} />
-      </Col>
+      <Loader
+        filename="/home/deck/Videos/SKVideo/Jump/Jump_Dash.png"
+        length={100}
+      />
+      <SKVideo start={200} end={300} />
+      <Loader
+        filename="/home/deck/Videos/SKVideo/Jump/Jump_Dash.png"
+        length={100}
+      />
     </Row>
   );
 }

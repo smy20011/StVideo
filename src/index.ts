@@ -1,5 +1,10 @@
+import { writeFileSync, writeSync } from "node:fs";
 import { MainVideo } from "./skvideo";
-import { render } from "./stvideo";
+import { Renderer } from "./stvideo";
 
-console.log(JSON.stringify(MainVideo(), null, 2));
-console.log(JSON.stringify(render(MainVideo(), 0), null, 2));
+const video = MainVideo();
+const renderer = new Renderer();
+console.log(JSON.stringify(video, null, 2));
+console.log(JSON.stringify(renderer.render(video), null, 2));
+
+writeFileSync("result.mlt", renderer.renderMlt(video));

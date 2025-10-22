@@ -1,8 +1,0 @@
-<mlt>
-  <producer id="producer0">
-    <property name="resource">/home/deck/Videos/challange.mkv</property>
-  </producer>
-  <producer id="producer1">
-    <property name="resource">/home/deck/Videos/SKVideo/Jump/Jump_Dash.png</property>
-  </producer>
-</mlt>
